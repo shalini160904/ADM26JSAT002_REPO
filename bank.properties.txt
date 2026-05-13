@@ -1,0 +1,3 @@
+bank name:hdfc
+acc no:000000
+amt:1200000
